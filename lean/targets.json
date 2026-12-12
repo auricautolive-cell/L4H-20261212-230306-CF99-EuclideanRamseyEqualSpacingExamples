@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF99-EuclideanRamseyEqualSpacingExamples",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "At equal red and blue spacing, the three pairs of lengths are $ (3,20)$, $(4,14)$ and $(5,8)$.",
+          "title": "Three equal-spacing avoidance bounds",
+          "value": "Three equal-spacing avoidance bounds."
+        },
+        "zh": {
+          "statement": "红蓝间距相同时，可以分别规避长度组合 $(3,20)$、$(4,14)$ 和 $(5,8)$。",
+          "title": "三个等间距规避界",
+          "value": "三个等间距规避界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Remark 2.5, page 4",
+        "path": "README.md",
+        "prior_credit": "Currier, Moore and Yip first established the three equal-spacing bounds in Theorem 1.1. Leung and Yip recover them in Remark 2.5 using circular gaps with explicit coloring parameters.",
+        "revision": "f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
+        "sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30"
+      },
+      "state": "preparing",
+      "target_digest": "c4077ba121024de30f5bced27bf72de8be63a54107894fb65a2afb5cda9875d9"
+    }
+  }
 }
