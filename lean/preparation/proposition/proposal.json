@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Remark 2.5. The criterion of Lemma 2.2 also recovers ( 2 ) in which the red and blue progressions have the same spacing. Taking $R=U=d$, exact evaluation using Lemma 2.4 gives $\\begin{array}{c|c|c|c}(r,M)&(p,s,d)&G_{p,r}(d)&G_{p,M}(d)\\\\ \\hline (3,20)&(29,7,7)&22&67/10\\\\ (4,14)&(29,9,10)&20&62/7\\\\ (5,8)&(5,2,2)&3&2\\end{array}$ In each row, $G_{p,r}(d)\\leq p-s$ and $G_{p,M}(d)\\leq s$. Rescaling gives the corresponding results of ( 2 ).",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyEqualSpacingExamples : Prop :=\n  euclideanRamseyAvoidance 3 20 1 ∧\n  euclideanRamseyAvoidance 4 14 1 ∧\n  euclideanRamseyAvoidance 5 8 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "Currier, Moore and Yip first established the three equal-spacing bounds in Theorem 1.1. Leung and Yip recover them in Remark 2.5 using circular gaps with explicit coloring parameters.",
+      "motivation": "Three equal-spacing avoidance bounds.",
+      "statement": "At equal red and blue spacing, the three pairs of lengths are $ (3,20)$, $(4,14)$ and $(5,8)$.",
+      "title": "Three equal-spacing avoidance bounds"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "Currier、Moore 和 Yip 首先在定理 1.1 中证明三个等间距规避界。Leung 和 Yip 在注记 2.5 中用圆周间隙和明确的着色参数重新推出这三个界。",
+      "motivation": "三个等间距规避界。",
+      "statement": "红蓝间距相同时，可以分别规避长度组合 $(3,20)$、$(4,14)$ 和 $(5,8)$。",
+      "title": "三个等间距规避界"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF99-EuclideanRamseyEqualSpacingExamples",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "At equal red and blue spacing, the three pairs of lengths are $ (3,20)$, $(4,14)$ and $(5,8)$.",
+      "correspondence": "The frozen target is the closed declaration ramseyEqualSpacingExamples.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-jaXyls_i_p-leZHBPyfv4uwu3hHOeLca1s4GltGR37Q",
+      "scope": "Remark 2.5, page 4",
+      "source_statement": "Remark 2.5. The criterion of Lemma 2.2 also recovers ( 2 ) in which the red and blue progressions have the same spacing. Taking $R=U=d$, exact evaluation using Lemma 2.4 gives $\\begin{array}{c|c|c|c}(r,M)&(p,s,d)&G_{p,r}(d)&G_{p,M}(d)\\\\ \\hline (3,20)&(29,7,7)&22&67/10\\\\ (4,14)&(29,9,10)&20&62/7\\\\ (5,8)&(5,2,2)&3&2\\end{array}$ In each row, $G_{p,r}(d)\\leq p-s$ and $G_{p,M}(d)\\leq s$. Rescaling gives the corresponding results of ( 2 )."
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
+    "reviewer": "site-review-jaXyls_i_p-leZHBPyfv4uwu3hHOeLca1s4GltGR37Q",
+    "source_sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30",
+    "target_digest": "c4077ba121024de30f5bced27bf72de8be63a54107894fb65a2afb5cda9875d9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Remark 2.5, page 4",
+    "path": "README.md",
+    "prior_credit": "Currier, Moore and Yip first established the three equal-spacing bounds in Theorem 1.1. Leung and Yip recover them in Remark 2.5 using circular gaps with explicit coloring parameters.",
+    "revision": "f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
+    "sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30"
+  },
+  "source_digest": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30",
+  "sources": {
+    "README.md": {
+      "sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef euclideanRamseyAvoidance (redLength blueLength : ℕ) (blueSpacing : ℝ) : Prop :=\n  ∀ n : ℕ, 0 < n →\n    ∃ color : EuclideanSpace ℝ (Fin n) → Bool,\n      (∀ a d, ‖d‖ = 1 → ∃ j : Fin redLength, color (a + j.val • d) = false) ∧\n      (∀ a d, ‖d‖ = blueSpacing → ∃ j : Fin blueLength, color (a + j.val • d) = true)\n\ndef ramseyEqualSpacingExamples : Prop :=\n  euclideanRamseyAvoidance 3 20 1 ∧\n  euclideanRamseyAvoidance 4 14 1 ∧\n  euclideanRamseyAvoidance 5 8 1\n\ndef wishpool_target_prop : Prop :=\n  ramseyEqualSpacingExamples\n",
+    "state": "preparing",
+    "target_digest": "c4077ba121024de30f5bced27bf72de8be63a54107894fb65a2afb5cda9875d9"
+  },
+  "target_id": "proposition"
+}
