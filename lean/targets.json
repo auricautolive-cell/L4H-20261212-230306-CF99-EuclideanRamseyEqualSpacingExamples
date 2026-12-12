@@ -24,6 +24,30 @@
           "value": "三个等间距规避界。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "At equal red and blue spacing, the three pairs of lengths are $ (3,20)$, $(4,14)$ and $(5,8)$.",
+          "correspondence": "The frozen target is the closed declaration ramseyEqualSpacingExamples.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-jaXyls_i_p-leZHBPyfv4uwu3hHOeLca1s4GltGR37Q",
+          "scope": "Remark 2.5, page 4",
+          "source_statement": "Remark 2.5. The criterion of Lemma 2.2 also recovers ( 2 ) in which the red and blue progressions have the same spacing. Taking $R=U=d$, exact evaluation using Lemma 2.4 gives $\\begin{array}{c|c|c|c}(r,M)&(p,s,d)&G_{p,r}(d)&G_{p,M}(d)\\\\ \\hline (3,20)&(29,7,7)&22&67/10\\\\ (4,14)&(29,9,10)&20&62/7\\\\ (5,8)&(5,2,2)&3&2\\end{array}$ In each row, $G_{p,r}(d)\\leq p-s$ and $G_{p,M}(d)\\leq s$. Rescaling gives the corresponding results of ( 2 )."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "8773d5298e27161ebe35934425655a5cda0c7a963999db2f1475770ddb6f728c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a02563e58ecc8f9c8edbc91e30d4e42c5294c6827ea200834476a4fec1f2f321"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
+        "reviewer": "site-review-jaXyls_i_p-leZHBPyfv4uwu3hHOeLca1s4GltGR37Q",
+        "source_sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30",
+        "target_digest": "c4077ba121024de30f5bced27bf72de8be63a54107894fb65a2afb5cda9875d9"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "f9ba078aebfc79e2e6697ebf132f6b76551dcf48",
         "sha256": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c4077ba121024de30f5bced27bf72de8be63a54107894fb65a2afb5cda9875d9"
     }
   }

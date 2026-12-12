@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The last row meets both gap thresholds exactly at three and two, so equality in the sufficient test matters.",
+      "clause": "source-claim",
+      "conclusion": "The combined proposition asserts the three avoidance pairs with lengths three and twenty, four and fourteen, and five and eight.",
+      "definitions": "Unit norm is used for both progression directions. Boolean color witnesses exclude the two monochromatic configurations.",
+      "dependencies": "The proposition uses EuclideanSpace and Bool. The source proves the result using the exact gap table, coloring criterion and rescaling.",
+      "hypotheses": "The red and blue spacing are both one after rescaling, with positive dimension and the displayed fixed length pairs.",
+      "nonvacuity": "In dimension one, unit-step arithmetic progressions exist for all six lengths. The three claims require actual colorings.",
+      "quantifiers": "Each of the three length pairs has a coloring in every positive dimension. A different coloring may be used for each pair.",
+      "scope_and_credit": "Currier, Moore and Yip first proved these three bounds. Leung and Yip recover them by the gap method in Remark 2.5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a02563e58ecc8f9c8edbc91e30d4e42c5294c6827ea200834476a4fec1f2f321",
+  "repository": "lean4human/L4H-20261212-230306-CF99-EuclideanRamseyEqualSpacingExamples",
+  "reviewer_operation": "site-review-jaXyls_i_p-leZHBPyfv4uwu3hHOeLca1s4GltGR37Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The current publication identifies the earlier authors and adds their fixed Theorem 1.1 reference. That theorem proves all three length pairs in Section 3.1. Remark 2.5 separately credits the current circular-gap derivation. The exact assigned Lean and manuscript bytes match those already checked.",
+  "source_digest": "0bf68d71faf92f0472e3d422521c2335ba3848060ee617b8560d067d4cd60f30",
+  "target_id": "proposition"
+}
